@@ -101,6 +101,7 @@ Motivation is temporary, but discipline is permanent. Daily LeetCode until I cra
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/ADITYA2463/LeetCode_Contribution/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0424-longest-repeating-character-replacement](https://github.com/ADITYA2463/LeetCode_Contribution/tree/master/0424-longest-repeating-character-replacement) |
+| [1143-longest-common-subsequence](https://github.com/ADITYA2463/LeetCode_Contribution/tree/master/1143-longest-common-subsequence) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ADITYA2463/LeetCode_Contribution/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 ## Math
 |  |
@@ -110,6 +111,7 @@ Motivation is temporary, but discipline is permanent. Daily LeetCode until I cra
 |  |
 | ------- |
 | [0509-fibonacci-number](https://github.com/ADITYA2463/LeetCode_Contribution/tree/master/0509-fibonacci-number) |
+| [1143-longest-common-subsequence](https://github.com/ADITYA2463/LeetCode_Contribution/tree/master/1143-longest-common-subsequence) |
 ## Recursion
 |  |
 | ------- |
@@ -132,4 +134,8 @@ Motivation is temporary, but discipline is permanent. Daily LeetCode until I cra
 |  |
 | ------- |
 | [0078-subsets](https://github.com/ADITYA2463/LeetCode_Contribution/tree/master/0078-subsets) |
+## Longest Common Subsequence
+|  |
+| ------- |
+| [1143-longest-common-subsequence](https://github.com/ADITYA2463/LeetCode_Contribution/tree/master/1143-longest-common-subsequence) |
 <!---LeetCode Topics End-->
